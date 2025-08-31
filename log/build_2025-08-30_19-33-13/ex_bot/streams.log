@@ -1,0 +1,70 @@
+[0.062s] Invoking command in '/home/neeraj/dev_ws/build/ex_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble /usr/bin/cmake /home/neeraj/dev_ws/src/ex_bot -DCMAKE_INSTALL_PREFIX=/home/neeraj/dev_ws/install/ex_bot
+[1.288s] -- The C compiler identification is GNU 11.4.0
+[2.006s] -- The CXX compiler identification is GNU 11.4.0
+[2.052s] -- Detecting C compiler ABI info
+[2.427s] -- Detecting C compiler ABI info - done
+[2.456s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.458s] -- Detecting C compile features
+[2.461s] -- Detecting C compile features - done
+[2.476s] -- Detecting CXX compiler ABI info
+[2.853s] -- Detecting CXX compiler ABI info - done
+[2.884s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.885s] -- Detecting CXX compile features
+[2.886s] -- Detecting CXX compile features - done
+[2.939s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.763s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.826s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.439s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.524s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.536s] -- Added test 'lint_cmake' to check CMake code style
+[5.545s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.591s] -- Added test 'xmllint' to check XML markup files
+[5.603s] -- Configuring done
+[5.623s] -- Generating done
+[5.630s] -- Build files have been written to: /home/neeraj/dev_ws/build/ex_bot
+[5.645s] Invoked command in '/home/neeraj/dev_ws/build/ex_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble /usr/bin/cmake /home/neeraj/dev_ws/src/ex_bot -DCMAKE_INSTALL_PREFIX=/home/neeraj/dev_ws/install/ex_bot
+[5.655s] Invoking command in '/home/neeraj/dev_ws/build/ex_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble /usr/bin/cmake --build /home/neeraj/dev_ws/build/ex_bot -- -j4 -l4
+[5.804s] Invoked command in '/home/neeraj/dev_ws/build/ex_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble /usr/bin/cmake --build /home/neeraj/dev_ws/build/ex_bot -- -j4 -l4
+[5.849s] Invoking command in '/home/neeraj/dev_ws/build/ex_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble /usr/bin/cmake --install /home/neeraj/dev_ws/build/ex_bot
+[5.877s] -- Install configuration: ""
+[5.877s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config
+[5.878s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/my_controllers.yaml
+[5.878s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/joystick.yaml
+[5.879s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/nav2_params.yaml
+[5.880s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/mapper_params_online_async.yaml
+[5.881s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/empty.yaml
+[5.882s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/waypoints.yaml
+[5.883s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description
+[5.883s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/ros2_control.xacro
+[5.884s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/inertial_macros.xacro
+[5.885s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/gazebo_control.xacro
+[5.886s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/lidar.xacro
+[5.887s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/robot.urdf.xacro
+[5.887s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/robot_core.xacro
+[5.888s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch
+[5.889s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/navigation_launch.py
+[5.890s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/nav2_gui.py
+[5.891s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/full.py
+[5.892s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/joystick.launch.py
+[5.893s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/launch_sim.launch.py
+[5.893s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/rsp.launch.py
+[5.894s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/realjoy.launch.py
+[5.895s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/localization_launch.py
+[5.896s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/worlds
+[5.896s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/worlds/empty.world
+[5.898s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ament_index/resource_index/package_run_dependencies/ex_bot
+[5.899s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ament_index/resource_index/parent_prefix_path/ex_bot
+[5.901s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/ament_prefix_path.sh
+[5.902s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/ament_prefix_path.dsv
+[5.903s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/path.sh
+[5.904s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/path.dsv
+[5.905s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.bash
+[5.906s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.sh
+[5.907s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.zsh
+[5.908s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.dsv
+[5.909s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/package.dsv
+[5.911s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ament_index/resource_index/packages/ex_bot
+[5.912s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/cmake/ex_botConfig.cmake
+[5.913s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/cmake/ex_botConfig-version.cmake
+[5.914s] -- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/package.xml
+[5.920s] Invoked command in '/home/neeraj/dev_ws/build/ex_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble /usr/bin/cmake --install /home/neeraj/dev_ws/build/ex_bot

@@ -1,0 +1,137 @@
+[0.000000] (-) TimerEvent: {}
+[0.001519] (ex_bot) JobQueued: {'identifier': 'ex_bot', 'dependencies': OrderedDict()}
+[0.001647] (ex_bot) JobStarted: {'identifier': 'ex_bot'}
+[0.057527] (ex_bot) JobProgress: {'identifier': 'ex_bot', 'progress': 'cmake'}
+[0.059804] (ex_bot) Command: {'cmd': ['/usr/bin/cmake', '/home/neeraj/dev_ws/src/ex_bot', '-DCMAKE_INSTALL_PREFIX=/home/neeraj/dev_ws/install/ex_bot'], 'cwd': '/home/neeraj/dev_ws/build/ex_bot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'neeraj'), ('SSH_CLIENT', '192.168.43.169 42152 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/neeraj'), ('CYCLONEDDS_URI', 'file:///home/neeraj/cyclonedds.xml'), ('OLDPWD', '/home/neeraj/dev_ws/src'), ('TERM_PROGRAM_VERSION', '1.102.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-90d8c979-971e-45ff-b0fe-fc6ac91cd2c9.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/neeraj/urc_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'neeraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/home/neeraj/.local/bin:/home/neeraj/bin:/opt/ros/humble/bin:/home/neeraj/.local/bin:/home/neeraj/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/neeraj/bin:/home/neeraj/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-b8931c9330.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/neeraj/urc_ws/install/ydlidar_ros2_driver:/home/neeraj/urc_ws/install/urc_description:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/neeraj/dev_ws/build/ex_bot'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.43.169 42152 192.168.43.166 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/neeraj/urc_ws/install/imu_publisher/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_serial/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_commander/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/neeraj/urc_ws/install/ydlidar_ros2_driver:/home/neeraj/urc_ws/install/urc_description:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble')]), 'shell': False}
+[0.099133] (-) TimerEvent: {}
+[0.200026] (-) TimerEvent: {}
+[0.301052] (-) TimerEvent: {}
+[0.402169] (-) TimerEvent: {}
+[0.503163] (-) TimerEvent: {}
+[0.603965] (-) TimerEvent: {}
+[0.704990] (-) TimerEvent: {}
+[0.806063] (-) TimerEvent: {}
+[0.907009] (-) TimerEvent: {}
+[1.007901] (-) TimerEvent: {}
+[1.108743] (-) TimerEvent: {}
+[1.209643] (-) TimerEvent: {}
+[1.288932] (ex_bot) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.309890] (-) TimerEvent: {}
+[1.410753] (-) TimerEvent: {}
+[1.511663] (-) TimerEvent: {}
+[1.612547] (-) TimerEvent: {}
+[1.713400] (-) TimerEvent: {}
+[1.814368] (-) TimerEvent: {}
+[1.915480] (-) TimerEvent: {}
+[2.007793] (ex_bot) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.015624] (-) TimerEvent: {}
+[2.053297] (ex_bot) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.115847] (-) TimerEvent: {}
+[2.216852] (-) TimerEvent: {}
+[2.317641] (-) TimerEvent: {}
+[2.418441] (-) TimerEvent: {}
+[2.428152] (ex_bot) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.457534] (ex_bot) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.459365] (ex_bot) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.462288] (ex_bot) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.477249] (ex_bot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.518654] (-) TimerEvent: {}
+[2.619501] (-) TimerEvent: {}
+[2.720209] (-) TimerEvent: {}
+[2.820908] (-) TimerEvent: {}
+[2.854190] (ex_bot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.885113] (ex_bot) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.886534] (ex_bot) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.887842] (ex_bot) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.921076] (-) TimerEvent: {}
+[2.940467] (ex_bot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.021290] (-) TimerEvent: {}
+[3.122120] (-) TimerEvent: {}
+[3.222977] (-) TimerEvent: {}
+[3.323669] (-) TimerEvent: {}
+[3.424388] (-) TimerEvent: {}
+[3.525196] (-) TimerEvent: {}
+[3.625904] (-) TimerEvent: {}
+[3.726762] (-) TimerEvent: {}
+[3.764749] (ex_bot) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.826940] (-) TimerEvent: {}
+[3.927658] (-) TimerEvent: {}
+[4.028281] (-) TimerEvent: {}
+[4.128925] (-) TimerEvent: {}
+[4.229558] (-) TimerEvent: {}
+[4.330243] (-) TimerEvent: {}
+[4.431004] (-) TimerEvent: {}
+[4.531901] (-) TimerEvent: {}
+[4.633024] (-) TimerEvent: {}
+[4.734136] (-) TimerEvent: {}
+[4.827464] (ex_bot) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.834357] (-) TimerEvent: {}
+[4.935091] (-) TimerEvent: {}
+[5.035849] (-) TimerEvent: {}
+[5.136522] (-) TimerEvent: {}
+[5.237171] (-) TimerEvent: {}
+[5.337819] (-) TimerEvent: {}
+[5.438627] (-) TimerEvent: {}
+[5.440406] (ex_bot) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[5.525052] (ex_bot) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.537800] (ex_bot) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.538666] (-) TimerEvent: {}
+[5.546777] (ex_bot) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.592800] (ex_bot) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.603724] (ex_bot) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.623956] (ex_bot) StdoutLine: {'line': b'-- Generating done\n'}
+[5.631550] (ex_bot) StdoutLine: {'line': b'-- Build files have been written to: /home/neeraj/dev_ws/build/ex_bot\n'}
+[5.638940] (-) TimerEvent: {}
+[5.645827] (ex_bot) CommandEnded: {'returncode': 0}
+[5.647865] (ex_bot) JobProgress: {'identifier': 'ex_bot', 'progress': 'build'}
+[5.650177] (ex_bot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/neeraj/dev_ws/build/ex_bot', '--', '-j4', '-l4'], 'cwd': '/home/neeraj/dev_ws/build/ex_bot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'neeraj'), ('SSH_CLIENT', '192.168.43.169 42152 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/neeraj'), ('CYCLONEDDS_URI', 'file:///home/neeraj/cyclonedds.xml'), ('OLDPWD', '/home/neeraj/dev_ws/src'), ('TERM_PROGRAM_VERSION', '1.102.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-90d8c979-971e-45ff-b0fe-fc6ac91cd2c9.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/neeraj/urc_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'neeraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/home/neeraj/.local/bin:/home/neeraj/bin:/opt/ros/humble/bin:/home/neeraj/.local/bin:/home/neeraj/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/neeraj/bin:/home/neeraj/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-b8931c9330.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/neeraj/urc_ws/install/ydlidar_ros2_driver:/home/neeraj/urc_ws/install/urc_description:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/neeraj/dev_ws/build/ex_bot'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.43.169 42152 192.168.43.166 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/neeraj/urc_ws/install/imu_publisher/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_serial/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_commander/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/neeraj/urc_ws/install/ydlidar_ros2_driver:/home/neeraj/urc_ws/install/urc_description:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble')]), 'shell': False}
+[5.739116] (-) TimerEvent: {}
+[5.805456] (ex_bot) CommandEnded: {'returncode': 0}
+[5.808267] (ex_bot) JobProgress: {'identifier': 'ex_bot', 'progress': 'install'}
+[5.839320] (-) TimerEvent: {}
+[5.843924] (ex_bot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/neeraj/dev_ws/build/ex_bot'], 'cwd': '/home/neeraj/dev_ws/build/ex_bot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'neeraj'), ('SSH_CLIENT', '192.168.43.169 42152 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/neeraj'), ('CYCLONEDDS_URI', 'file:///home/neeraj/cyclonedds.xml'), ('OLDPWD', '/home/neeraj/dev_ws/src'), ('TERM_PROGRAM_VERSION', '1.102.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-90d8c979-971e-45ff-b0fe-fc6ac91cd2c9.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/node'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/neeraj/urc_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'neeraj'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/neeraj/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/bin/remote-cli:/home/neeraj/.local/bin:/home/neeraj/bin:/opt/ros/humble/bin:/home/neeraj/.local/bin:/home/neeraj/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/neeraj/bin:/home/neeraj/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-b8931c9330.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/neeraj/urc_ws/install/ydlidar_ros2_driver:/home/neeraj/urc_ws/install/urc_description:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/neeraj/dev_ws/build/ex_bot'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.43.169 42152 192.168.43.166 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/neeraj/urc_ws/install/imu_publisher/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_serial/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_commander/lib/python3.10/site-packages:/home/neeraj/urc_ws/install/arduino_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/neeraj/urc_ws/install/ydlidar_ros2_driver:/home/neeraj/urc_ws/install/urc_description:/home/neeraj/urc_ws/install/imu_publisher:/home/neeraj/urc_ws/install/arduino_serial:/home/neeraj/urc_ws/install/arduino_commander:/home/neeraj/urc_ws/install/arduino_bridge:/opt/ros/humble')]), 'shell': False}
+[5.877622] (ex_bot) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.878524] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config\n'}
+[5.879017] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/my_controllers.yaml\n'}
+[5.879801] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/joystick.yaml\n'}
+[5.880662] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/nav2_params.yaml\n'}
+[5.881572] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/mapper_params_online_async.yaml\n'}
+[5.882448] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/empty.yaml\n'}
+[5.883245] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/config/waypoints.yaml\n'}
+[5.883955] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description\n'}
+[5.884523] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/ros2_control.xacro\n'}
+[5.885394] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/inertial_macros.xacro\n'}
+[5.886269] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/gazebo_control.xacro\n'}
+[5.887257] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/lidar.xacro\n'}
+[5.888097] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/robot.urdf.xacro\n'}
+[5.888901] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/description/robot_core.xacro\n'}
+[5.889759] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch\n'}
+[5.890726] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/navigation_launch.py\n'}
+[5.891682] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/nav2_gui.py\n'}
+[5.892437] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/full.py\n'}
+[5.893176] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/joystick.launch.py\n'}
+[5.893997] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/launch_sim.launch.py\n'}
+[5.894898] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/rsp.launch.py\n'}
+[5.895719] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/realjoy.launch.py\n'}
+[5.896499] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/launch/localization_launch.py\n'}
+[5.897258] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/worlds\n'}
+[5.897767] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/worlds/empty.world\n'}
+[5.899291] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ament_index/resource_index/package_run_dependencies/ex_bot\n'}
+[5.900766] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ament_index/resource_index/parent_prefix_path/ex_bot\n'}
+[5.902145] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/ament_prefix_path.sh\n'}
+[5.903226] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/ament_prefix_path.dsv\n'}
+[5.904253] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/path.sh\n'}
+[5.905283] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/environment/path.dsv\n'}
+[5.906354] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.bash\n'}
+[5.907456] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.sh\n'}
+[5.908420] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.zsh\n'}
+[5.909432] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/local_setup.dsv\n'}
+[5.910413] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/package.dsv\n'}
+[5.911856] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ament_index/resource_index/packages/ex_bot\n'}
+[5.913264] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/cmake/ex_botConfig.cmake\n'}
+[5.914219] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/cmake/ex_botConfig-version.cmake\n'}
+[5.915347] (ex_bot) StdoutLine: {'line': b'-- Installing: /home/neeraj/dev_ws/install/ex_bot/share/ex_bot/package.xml\n'}
+[5.920986] (ex_bot) CommandEnded: {'returncode': 0}
+[5.939464] (-) TimerEvent: {}
+[6.020684] (ex_bot) JobEnded: {'identifier': 'ex_bot', 'rc': 0}
+[6.023142] (-) EventReactorShutdown: {}
